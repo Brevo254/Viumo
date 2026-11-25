@@ -1,17 +1,17 @@
 {
-  "id": "2026-10-08-01",
-  "date": "2026-10-08",
-  "title": "VIUMO SERVICE UPDATE",
+  "id": "2026-11-26-01",
+  "date": "2026-11-26",
+  "title": "QUICK HEADS UP ON STREAMING 🎬",
   "blocks": [
     {
       "type": "text",
-      "content": "🛠️ *Hey everyone! 👋\n\nWe know a few features inside VIUMO haven't been working quite right lately, and we're super sorry about the hassle.\n\nWe hear you loud and clear! Our team is already under the hood fixing things up to get a fresh update out to you ASAP. \n\nThanks a ton for rocking with us while we tune things up—we couldn't ask for a better community! ❤️\n\n— *The VIUMO Team*"
+      "content": "Hey VIUMO fam! 👋\n\nWe know movie playback has been failing for the past few days, and we're really sorry for ruining your watch time.\n\nWe've pinpointed the issue with our streaming sources and are currently away from our main workstation, but we're jumping straight onto a fix as soon as we're back at the desk. You won't even need to hunt around—we'll push the fix through right away.\n\nThank you so much for sticking with us and being such an awesome community. Hang tight, smooth streaming is coming right back! ❤️\n\n— *The VIUMO Team*"
     },
     {
       "type": "link",
-      "label": "Contact Official Support (WhatsApp)",
+      "label": "Report an Issue / Chat on WhatsApp",
       "url": "https://wa.me/254797753972"
     }
   ],
-  "button": "UNDERSTOOD, THANKS! 🚀"
+  "button": "GOT IT, HANGING TIGHT! 🙌"
 }
