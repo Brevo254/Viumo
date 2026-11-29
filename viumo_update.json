@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.1.7",
+  "versionCode": 21,
+  "versionName": "1.1.8",
   "apkUrl": "https://pub-655df1fb02cc4bedbf3c5c50e396886c.r2.dev/app-release.apk",
   "forceUpdate": true,
-  "changelog": "VIUMO v1.1.7 • Fresh & Focused! 🚀✨\n\nWhat’s New:\n🌐 Multi-Language Audio: Switch seamlessly between Hindi, English, Español, and more!\n🎯 Minimalist Home Redesign: Cleared out the clutter so you hit the top picks faster\n⚡ Performance Polish: Smoother playback and overall stability fixes\n\nSometimes less is more—enjoy the refined look! ❤️"
+  "changelog": "VIUMO v1.1.8 • Streaming Restored 🎬✅\n\nWhat’s Fixed:\n• Restored movie and series playback across the app\n• Resolved the backend connection and link loading errors\n• General stability improvements\n\nThanks for your patience while we sorted this out—enjoy the show! ❤️"
 }
