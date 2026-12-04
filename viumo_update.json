@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.1.8",
+  "versionCode": 22,
+  "versionName": "1.1.9",
   "apkUrl": "https://pub-655df1fb02cc4bedbf3c5c50e396886c.r2.dev/app-release.apk",
-  "forceUpdate": true,
-  "changelog": "VIUMO v1.1.8 • Streaming Restored 🎬✅\n\nWhat’s Fixed:\n• Restored movie and series playback across the app\n• Resolved the backend connection and link loading errors\n• General stability improvements\n\nThanks for your patience while we sorted this out—enjoy the show! ❤️"
+  "forceUpdate": false,
+  "changelog": "VIUMO v1.1.9 • A Major Experience Upgrade 🚀🎬\n\nWhat's New:\n• Play and pause downloads\n• Background downloads\n• Redesigned search navigation\n• Improved download speeds\n• Faster app updates\n• New and improved UI\n\nA collection of highly requested improvements to make your VIUMO experience smoother, faster and more convenient.\n\nThank you for growing with us! ❤️"
 }
