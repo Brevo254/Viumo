@@ -1,7 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.2.1",
+  "versionCode": 23,
+  "versionName": "1.2.0",
   "apkUrl": "https://pub-655df1fb02cc4bedbf3c5c50e396886c.r2.dev/app-release.apk",
   "forceUpdate": false,
-  "changelog": "VIUMO v1.2.0 • Maintenance & Experience Testing 🛠️🎬\n\nThis is an optional test update intended to help us verify the redesigned download experience and ensure VIUMO's systems continue running smoothly.\n\nWhat's Included:\n• Modernized download interface testing\n• Improved download interactions and usability\n• Routine system maintenance and stability checks\n• General UI refinements\n\nImportant:\n• This update is optional.\n• You can skip it and continue using your current version of VIUMO.\n• Your feedback and experience help us ensure everything works as expected.\n\nWe're continuously refining VIUMO behind the scenes to deliver a smoother, more reliable experience.\n\nThank you for being part of VIUMO! ❤️"
-}
+  "changelog": ""
