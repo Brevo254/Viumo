@@ -1,17 +1,17 @@
 {
-  "id": "2026-12-15-01",
-  "date": "2026-12-15",
-  "title": "A NEW CHAPTER FOR VIUMO ❤️🎬",
-  "blocks": [
-    {
-      "type": "text",
-      "content": "Hey VIUMO fam! 👋❤️\n\nFirst, the good news: ALL features—including offline downloads and Watch Rooms—remain 100% available to everyone.\n\nAs VIUMO grows, server and maintenance costs grow too. To keep the app fast, stable, and free to use, we're introducing light, non-intrusive ads alongside an optional ad-free subscription.\n\n🎬 HOW ADS WORK (ZERO INTERRUPTIONS)\nYour watchtime matters. You will NEVER get interrupted mid-movie:\n• 1 short ad only BEFORE you start a stream or download.\n• Zero mid-movie pop-ups or playback interruptions.\n\n⭐ WANT AN AD-FREE EXPERIENCE?\nGo completely ad-free for just $1/month—less than a cup of coffee. Whether you watch with ads or subscribe, you get the exact same full app.\n\n💬 GOT THOUGHTS OR SUGGESTIONS?\nWe're building VIUMO together. If anything feels off or you have ideas to make the app better, reach out directly below.\n\nThank you for streaming, sharing, and being part of the journey! ❤️\n\n— The VIUMO Team"
-    },
-    {
-      "type": "link",
-      "label": "💬 Chat / Share Feedback on WhatsApp",
-      "url": "https://wa.me/254797753972"
-    }
-  ],
-  "button": "GOT IT, LET'S WATCH! 🍿"
+"id": "2026-12-25-01",
+"date": "2026-12-25",
+"title": "A TEMPORARY INTERRUPTION ❤️🎬",
+"blocks": [
+{
+"type": "text",
+"content": "Hey VIUMO fam! 👋❤️\n\nWe'd like to let you know that we're currently experiencing a technical issue affecting movie and series streaming on VIUMO. As a result, some users may be unable to access or play content at the moment.\n\n🔧 WHAT'S HAPPENING?\nOur team is actively investigating the issue, running tests, and working to identify the cause so we can restore streaming services as soon as possible.\n\n❤️ WHAT DOES THIS MEAN FOR YOU?\n• Streaming access is temporarily unavailable.\n• Your VIUMO account and existing app features remain available.\n• Your downloaded content remains accessible offline, provided it is already available on your device.\n• You don't need to reinstall the app or clear your data.\n\n🎬 WE'RE WORKING ON IT!\nWe understand how frustrating it can be when you're ready to watch something and it simply doesn't work. We're just as eager to get everything running again.\n\nPlease bear with us as we work through this. We'll share another update once we have meaningful progress or streaming access has been restored.\n\nVIUMO isn't going anywhere. This is a temporary technical setback, and we're committed to getting your entertainment back online.\n\nThank you for your patience, continued support, and for being part of the VIUMO family. ❤️\n\n— The VIUMO Team"
+},
+{
+"type": "link",
+"label": "💬 Contact VIUMO Support",
+"url": "https://wa.me/254797753972"
+}
+],
+"button": "UNDERSTOOD ❤️"
 }
